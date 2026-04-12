@@ -35,7 +35,7 @@ Identified and removed 110 corrupted images with identical segmentation maps (de
 | Validation | 54.6% |
 | Competition test | 52.7% |
 
-Full methodology and model comparison available in [`report.pdf`](report.pdf).
+Full methodology and model comparison available in [`report.pdf`](Report.pdf).
 
 ## Repository Structure
 ```
